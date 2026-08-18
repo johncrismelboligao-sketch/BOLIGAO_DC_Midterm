@@ -1,13 +1,17 @@
 <script setup>
 // import HelloWorld from './components/HelloWorld.vue'
-import EventForm from './components/EventForm.vue'
-import EventDisplay from './components/EventDisplay.vue';
+import EnrollmentForm from './components/EnrollmentForm.vue'
+import EnrollmentDisplay from './components/EnrollmentDisplay.vue'
+import { ref } from 'vue';
+
+const enrollmentData = ref(null);
+
+function handleEnrollment(data) {
+    enrollmentData.value = data;
+}
 </script>
 
 <template>
-  <!-- <HelloWorld /> -->
-  <EventForm />
-  <EventDisplay :enrollment="enrollment"/>
-
-
+    <EnrollmentForm @enrollmentSubmitted="handleEnrollment" />
+    <EnrollmentDisplay :enrollmentData="enrollmentData" />
 </template>

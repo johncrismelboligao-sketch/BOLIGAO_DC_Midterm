@@ -10,13 +10,12 @@ const props = defineProps({
 <template>
   <div>
     <h2>Event Registration Details</h2>
-    <p>Field: {{ props.enrollment.field }}</p>
-    <p>Name: {{ props.enrollment.name }}</p>
-    <p>Student ID: {{ props.enrollment.studentId }}</p>
+    <p>StudentName: {{ props.enrollment.name }}</p>
+    <p>StudentID: {{ props.enrollment.studentId }}</p>
     <p>Email: {{ props.enrollment.email }}</p>
-    <p>Event: {{ props.enrollment.event }}</p>
-    <p>Attendance Type: {{ props.enrollment.attendanceType }}</p>
-    <p>Confirmation: {{ props.enrollment.confirmation }}</p>
-    <p>Purpose: {{ props.enrollment.purpose }}</p>
+    <p>Course: {{ props.enrollment.email }}</p>
+    <p>YearLevel: {{ props.enrollment.event }}</p>
+    <p>EnrollmentConfirmation: {{ props.enrollment.attendanceType }}</p>
+    <p>ReasonForEnrollment: {{ props.enrollment.confirmation }}</p>
   </div>
 </template>
